@@ -52,6 +52,7 @@ h1{
 fieldset{border:0;margin:0;padding:0;min-width:0}
 legend{padding:0;margin-bottom:7px;font-size:1.15rem}
 .opts{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.opt:nth-child(5):last-child{grid-column:1/-1}
 .opt{position:relative;display:grid;place-items:center;min-height:46px;padding:6px 4px 4px;border:2px solid var(--line);border-radius:12px;background:var(--key);font-size:1.02rem;line-height:1.05;text-align:center;cursor:pointer}
 .opt input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer}
 .opt:hover,.btn2:hover:enabled{border-color:var(--neon)}
@@ -287,6 +288,9 @@ const LOOPS = {
     'Chat':     () => goats('<[g4 ~ c3 ~] [ab3 ~ eb4 ~] [bb3 ~ g3 ~] [f4 ~ bb2 ~]>'),
     'Panic':    () => goats('<[c4 eb4 g4 eb4] [c4 eb4 ab4 eb4] [bb3 eb4 g4 eb4] [bb3 d4 f4 d4]>'),
     'One goat': () => goats('<[~ ~ ~ c4] ~ [~ ~ ~ g3] ~>'),
+    // First verse of the Gregorian Magnificat (eighth tone), one bleat per syllable:
+    //                                Ma  gni     fi  cat   a   ni  ma      me  a      Do mi  num
+    'Magnifigoat': () => goats('<[bb3 [c4 eb4] eb4 eb4] [eb4 eb4 eb4 ~] [d4 eb4] [c4 bb3 bb3 ~]>'),
   }},
 };
 // Ready-made songs that every visitor finds in the list. To add one: make a song, press "Copy link",
